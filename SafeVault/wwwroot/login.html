@@ -1,0 +1,35 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeVault - Login</title>
+</head>
+<body>
+    <h1>SafeVault Login</h1>
+    <p>Authenticate to access vault features. Passwords are verified against BCrypt hashes.</p>
+
+    <form action="/login" method="post" autocomplete="on">
+        <label for="username">Username:</label>
+        <input type="text"
+               id="username"
+               name="username"
+               maxlength="100"
+               pattern="[A-Za-z0-9_\-]{3,100}"
+               required
+               autocomplete="username">
+
+        <label for="password">Password:</label>
+        <input type="password"
+               id="password"
+               name="password"
+               minlength="8"
+               maxlength="128"
+               required
+               autocomplete="current-password">
+
+        <button type="submit">Log in</button>
+    </form>
+</body>
+</html>
